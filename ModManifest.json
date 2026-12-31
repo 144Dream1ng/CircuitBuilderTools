@@ -1,0 +1,20 @@
+{
+  "guid": "7c0b8f5e3d6a4c1f9e2b4a8d5c6f7012",
+  "name": "CircuitBuilderTools",
+  "version": "0.7.0",
+  "displayName": "Circuit Builder Tools",
+  "skipSafetyChecks": false,
+  "disableScripts": false,
+  "accessesExtraAssemblies": true,
+  "disableHarmonyPatching": false,
+  "requiredOn": 0,
+  "files": [
+    { "path": "Scripts/BuilderToolsMod.cs", "guid": "" },
+    { "path": "Scripts/BuilderInput.cs", "guid": "" },
+    { "path": "Scripts/WorldEditor.cs", "guid": "" },
+    { "path": "Scripts/BuilderOverlay.cs", "guid": "" },
+    { "path": "Scripts/CircuitFiles.cs", "guid": "" },
+    { "path": "Scripts/CircuitPanel.cs", "guid": "" }
+  ],
+  "dependencies": []
+}
